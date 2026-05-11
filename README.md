@@ -1,4 +1,4 @@
-ESTO ES UN MANUAL DE INSTRUCCIONES.
+ESTO ES UN MANUAL 
 ## Uso del programa
 1. Ejecuta el programa desde IntelliJ.
 2. Selecciona una opción del menú.

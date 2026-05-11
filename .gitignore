@@ -1,0 +1,14 @@
+# IntelliJ IDEA y VS Code [cite: 40]
+.idea/ [cite: 41]
+*.iml [cite: 42]
+.vscode/
+
+# Salidas de compilación [cite: 43]
+out/ [cite: 44]
+build/ [cite: 45]
+target/ [cite: 46]
+*.class [cite: 47]
+
+# Sistema [cite: 48]
+.DS_Store [cite: 49]
+Thumbs.db [cite: 49]
